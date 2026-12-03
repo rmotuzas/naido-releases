@@ -1,5 +1,29 @@
 [
   {
+    "version": "0.1.223",
+    "date": "2026-12-03",
+    "lt": [
+      "Telefone šifruotų žinučių tekstas vėl rodomas pranešime ir užrakintame telefone, kai Naido ilgiau buvo fone; iš pranešimo tada taip pat galima atsakyti ar pažymėti perskaityta.",
+      "Paspaudus žmogų paieškoje, paminėjimą žinutėje ar narį sąraše, pokalbis su juo atidaromas iš karto, be klausimo.",
+      "Pataisyta: paspaudus žmogų iškart po paleidimo, nebesukuriamas antras pokalbis su juo."
+    ],
+    "en": [
+      "On phones the text of encrypted messages shows in the notification again when the phone is locked and Naido has been in the background for a while; replying or marking as read from the notification works then too.",
+      "Clicking a person in search, a mention in a message or a member in a list opens the chat with them right away, without asking.",
+      "Fixed: clicking a person right after Naido starts no longer creates a second chat with them."
+    ],
+    "de": [
+      "Auf dem Telefon erscheint der Text verschlüsselter Nachrichten wieder in der Benachrichtigung, auch bei gesperrtem Telefon, wenn Naido länger im Hintergrund war; Antworten oder Als-gelesen-Markieren aus der Benachrichtigung funktioniert dann ebenfalls.",
+      "Ein Klick auf eine Person in der Suche, eine Erwähnung in einer Nachricht oder ein Mitglied in einer Liste öffnet den Chat mit ihr sofort, ohne Rückfrage.",
+      "Behoben: Ein Klick auf eine Person direkt nach dem Start von Naido erstellt keinen zweiten Chat mit ihr mehr."
+    ],
+    "fr": [
+      "Sur téléphone, le texte des messages chiffrés s’affiche de nouveau dans la notification, même téléphone verrouillé, quand Naido est resté longtemps en arrière-plan ; répondre ou marquer comme lu depuis la notification fonctionne alors aussi.",
+      "Un clic sur une personne dans la recherche, sur une mention dans un message ou sur un membre dans une liste ouvre aussitôt la discussion avec elle, sans demander.",
+      "Corrigé : un clic sur une personne juste après le démarrage de Naido ne crée plus une deuxième discussion avec elle."
+    ]
+  },
+  {
     "version": "0.1.220",
     "date": "2026-11-28",
     "lt": [
