@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.1.224",
+    "date": "2026-12-04",
+    "lt": [
+      "Paspaudus veidukus po žinute, matyti, kas ją matė ir kada; iš sąrašo galima atidaryti žmogaus profilį ar pokalbį su juo."
+    ],
+    "en": [
+      "Clicking the faces under a message shows who has seen it and when; from the list you can open a person's profile or a chat with them."
+    ],
+    "de": [
+      "Ein Klick auf die Gesichter unter einer Nachricht zeigt, wer sie gesehen hat und wann; aus der Liste lässt sich das Profil einer Person oder ein Chat mit ihr öffnen."
+    ],
+    "fr": [
+      "Un clic sur les visages sous un message montre qui l’a vu et quand ; depuis la liste, vous pouvez ouvrir le profil d’une personne ou une discussion avec elle."
+    ]
+  },
+  {
     "version": "0.1.223",
     "date": "2026-12-03",
     "lt": [
