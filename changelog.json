@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.1.225",
+    "date": "2026-12-07",
+    "lt": [
+      "Naido žinutės rodomos ir Android Auto: automobilis jas perskaito balsu, o atsakyti galima balsu."
+    ],
+    "en": [
+      "Naido messages now show in Android Auto: the car reads them aloud, and you can answer by voice."
+    ],
+    "de": [
+      "Naido-Nachrichten erscheinen jetzt auch in Android Auto: Das Auto liest sie vor, und Sie können per Sprache antworten."
+    ],
+    "fr": [
+      "Les messages Naido s’affichent désormais dans Android Auto : la voiture les lit à voix haute, et vous pouvez répondre à la voix."
+    ]
+  },
+  {
     "version": "0.1.224",
     "date": "2026-12-04",
     "lt": [
