@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.1.226",
+    "date": "2026-12-09",
+    "lt": [
+      "Greitąsias reakcijas virš žinutės galite pasirinkti patys: Nustatymai → Išvaizda arba „Keisti greitąsias reakcijas“ po „+“. Naido pasiūlo tas, kurias naudojate dažniausiai."
+    ],
+    "en": [
+      "You can now choose the quick reactions above a message: Settings → Appearance, or “Change quick reactions” under “+”. Naido suggests the ones you use most."
+    ],
+    "de": [
+      "Die Schnellreaktionen über einer Nachricht wählen Sie jetzt selbst: Einstellungen → Darstellung oder „Schnellreaktionen ändern“ unter „+“. Naido schlägt die vor, die Sie am häufigsten verwenden."
+    ],
+    "fr": [
+      "Vous pouvez désormais choisir les réactions rapides au-dessus d’un message : Paramètres → Apparence, ou « Modifier les réactions rapides » sous « + ». Naido propose celles que vous utilisez le plus."
+    ]
+  },
+  {
     "version": "0.1.225",
     "date": "2026-12-07",
     "lt": [
